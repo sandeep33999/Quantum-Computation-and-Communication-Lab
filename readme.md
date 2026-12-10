@@ -9,7 +9,7 @@ This repository contains the computational and simulation work completed for the
 - **Course:** Quantum Computation and Communication Laboratory (`QCP7030`)
 - **Course Type:** Specialization Open Elective (UG)
 - **Credits:** 2
-- **Instructor:** Prof. V. Narayan
+- **Instructor:** Prof. V. Narayanan
 - **Institution:** Indian Institute of Technology (IIT) Jodhpur
 - **Semester:** VII Semester (August – November 2026)
 - **Grade:** A
