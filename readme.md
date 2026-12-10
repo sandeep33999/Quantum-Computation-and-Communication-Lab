@@ -1,13 +1,18 @@
 # Quantum Computation and Communication Laboratory (QCP7030)
 
-This repository contains the lab works, assignments, experiment reports, and exam notebooks completed for **Quantum Computation and Communication Laboratory (QCP7030)** at **IIT Jodhpur**.
+## About
+
+This repository contains the computational and simulation work completed for the **Quantum Computation and Communication Laboratory (`QCP7030`)** at **IIT Jodhpur**. The course was offered during the **VII Semester (August – November 2026)** of my undergraduate program as a **Specialization Open Elective** carrying **2 Credits**, in which I scored an **A** grade.
 
 ## Course Details
 
 - **Course:** Quantum Computation and Communication Laboratory (`QCP7030`)
+- **Course Type:** Specialization Open Elective (UG)
+- **Credits:** 2
 - **Instructor:** Prof. V. Narayan
 - **Institution:** Indian Institute of Technology (IIT) Jodhpur
 - **Semester:** VII Semester (August – November 2026)
+- **Grade:** A
 
 ## Repository Structure
 
